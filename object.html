@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Question 1: Object Access
+const student = {
+  name: "Zain",
+  age: 21,
+  city: "Sukkur"
+};
+document.write("<b>Q1:</b><br>");
+document.write("Student Name: " + student.name + "<br>");
+document.write("Student City: " + student['city'] + "<br><br>");
+
+// Question 2: Array of Objects
+const employees = [
+  { name: "Abbas", department: "Engineering", salary: 75000 },
+  { name: "Faizan", department: "Design", salary: 65000 },
+  { name: "Charlie", department: "Marketing", salary: 55000 }
+];
+document.write("<b>Q2:</b><br>");
+document.write("Second Employee Name: " + employees[1].name + "<br>");
+document.write("Third Employee Salary: " + employees[2].salary + "<br><br>");
+
+// Question 3: For-In Loop
+const product = {
+  title: "Laptop",
+  price: 1200,
+  category: "Electronics"
+};
+document.write("<b>Q3: Product Details:</b><br>");
+for (let key in product) {
+  document.write(key + ": " + product[key] + "<br>");
+}
+document.write("<br>");
+
+// Question 4: Dynamic Array Access
+const user = {
+  name: "Sarah",
+  email: "sarah@example.com",
+  skills: ["HTML", "CSS", "JavaScript", "React", "Node.js"]
+};
+document.write("<b>Q4: Skills:</b><br>");
+document.write("First Skill: " + user.skills[0] + "<br>");
+document.write("Last Skill: " + user.skills[user.skills.length - 1] + "<br><br>");
+
+// Question 5: Object.keys() and Length
+const car = {
+  brand: "Toyota",
+  model: "Camry",
+  year: 2022,
+  color: "White"
+};
+const keys = Object.keys(car);
+document.write("<b>Q5: Car Properties:</b><br>");
+document.write("Keys: " + keys.join(", ") + "<br>");
+document.write("Total Properties: " + keys.length + "<br><br>");
+
+// Question 6: Object.values() and Loop
+const book = {
+  title: "The Alchemist",
+  author: "Paulo Coelho",
+  price: 500
+};
+const values = Object.values(book);
+document.write("<b>Q6: Book Values:</b><br>");
+for (let i = 0; i < values.length; i++) {
+  document.write("Value: " + values[i] + "<br>");
+}
+
+
+
+
+    </script>
+</body>
+</html>
